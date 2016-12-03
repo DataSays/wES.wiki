@@ -6,8 +6,8 @@ A Java Retrofit2/OkHttp client, it was generated from [ElasticSearch Rest API sp
 ## wES-client core class
 
 + `org.datasays.wes.core.BaseEsHelper`: The okhttp3 like API to visit the ElasticSearch. It support all ElasticSearch API `org.datasays.wes.actions` and Enum types `org.datasays.wes.types`. You can use URL ways or send GET/POST/PUT/HEAD/DELETE request with a Json request body. The source code include all comments like this:
-![Url Params](../docs/images/Api1.png "Url Params")
-![Url Part, Request Body and supported HTTP methods](../docs/images/Api2.png  "Url Part, Request Body and supported HTTP methods")
+![Url Params](https://github.com/DataSays/wES/blob/master/docs/images/Api1.png?raw=true "Url Params")
+![Url Part, Request Body and supported HTTP methods](https://github.com/DataSays/wES/blob/master/docs/images/Api2.png?raw=true  "Url Part, Request Body and supported HTTP methods")
 + `org.datasays.wes.core.IConvert`: A Java interface for JSON serializer and parser.
 + `org.datasays.wes.client.EsService`: The retrofit2 like API to visit the ElasticSearch. It only support to convert Json response to Object and can't pass the params on URL. So it can't used on complex scene. we will fix it with a better implement ASAP.
 
